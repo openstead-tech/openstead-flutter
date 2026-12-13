@@ -230,3 +230,7 @@ This repo is licensed under MIT.
 - [Quickstart: Flutter](https://supabase.com/docs/guides/with-flutter)
 - [Flutter Tutorial: building a Flutter chat app](https://supabase.com/blog/flutter-tutorial-building-a-chat-app)
 - [Flutter Tutorial - Part 2: Authentication and Authorization with RLS](https://supabase.com/blog/flutter-authentication-and-authorization-with-rls)
+
+## Openstead Studio
+
+See the [Openstead Studio setup guide](openstead/README.md) for local Studio configuration.
