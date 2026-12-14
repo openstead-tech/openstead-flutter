@@ -12,3 +12,14 @@ final client = Supabase.instance.client;
 ```
 
 Replace `example` in sample queries with a table your project exposes and permits through RLS.
+
+## Local smoke check
+
+Load the [disposable test fixture](https://github.com/openstead-tech/studio-mcp/blob/studio-local-connect-smoke/openstead/sdk-smoke-fixture.sql) in Studio. Set `OPENSTEAD_URL` and `OPENSTEAD_PUBLISHABLE_KEY` (the legacy anon key is also supported) to that project's Connect values. From the `openstead` directory run:
+
+```sh
+cd smoke
+flutter test test/connect_test.dart
+```
+
+The check reads one synthetic row through the project gateway under the anonymous role.
